@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.db
+server/uploads/selfies/*
+server/uploads/closet/*
+!server/uploads/selfies/.gitkeep
+!server/uploads/closet/.gitkeep
+.DS_Store
